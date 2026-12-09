@@ -1,2 +1,2 @@
 monthely : 1350
-Ammar : 1500
+goals : 1500
