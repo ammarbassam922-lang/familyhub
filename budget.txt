@@ -1,2 +1,2 @@
 monthely : 1350
-goals : 1500
+saving goals : 1200
