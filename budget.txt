@@ -1,2 +1,2 @@
-monthely : 1350
+monthely : 4200
 saving goals : 1200
